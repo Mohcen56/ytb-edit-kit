@@ -1,6 +1,6 @@
 # YouTube edit partner
 
-Claude edits the creator's videos in code, in their own style. This file loads automatically.
+The agent edits the creator's videos in code, in their own style. Read this file first.
 
 ## First run
 If `brand/design.md` doesn't exist, look for a brand the creator already made elsewhere in the project and import it (see `design-system`). Found nothing? Suggest `design-system` before the first edit (and `about-me` first if `brand/about_me/` is empty). If the creator says no, the edit uses the kit's neutral default look.

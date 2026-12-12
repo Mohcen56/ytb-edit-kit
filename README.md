@@ -51,7 +51,7 @@ pip install -r requirements.txt
 
 **3. Start**
 
-Open the folder in **Claude Code**, **Codex** (`AGENTS.md` + `.agents/skills/` are included), or **Antigravity** (tell it to read `GEMINI.md` first) and say:
+Open the folder in **Claude Code**, **Codex** (`AGENTS.md` + `.agents/skills/` are included; call a skill with `$edit` or just ask), or **Antigravity** (tell it to read `GEMINI.md` first) and say:
 ```
 build my design system
 ```
@@ -83,7 +83,9 @@ Only want captions for CapCut, Premiere or DaVinci? `python tools/captions.py wo
 | `design-system` | Asks you questions, with visual previews, until you have your own colours, fonts, captions, sound and editing rules |
 | `script-and-audio` | Structures your script into visual beats and cuts/tightens your voiceover (with Whisper skipped-span checks) |
 | `edit` | Edits your video from your voiceover: storyboard first, then render, then it checks its own work |
-| `about-me` | Interviews you once so Claude always knows who you are, your audience and how you talk |
+| `about-me` | Interviews you once so the agent always knows who you are, your audience and how you talk |
+
+Changed a skill? Edit it in `.claude/skills/`, then run `python tools/sync_skills.py` so Codex and Antigravity get the same version.
 
 **Tools** (`tools/`)
 | Tool | What it does |
@@ -96,7 +98,7 @@ Only want captions for CapCut, Premiere or DaVinci? `python tools/captions.py wo
 
 ## ✦ Optional: let it hear
 
-Claude can't hear audio on its own. [earshot](https://github.com/Leonxlnx/earshot) by Leon Lin (MIT) gives it ears: it picks sound effects, checks your mix and lines sound up with cuts. Install it from its repo, add it as an MCP server, and copy its `skills/earshot` folder into `.claude/skills/`.
+Coding agents can't hear audio on their own. [earshot](https://github.com/Leonxlnx/earshot) by Leon Lin (MIT) gives it ears: it picks sound effects, checks your mix and lines sound up with cuts. Install it from its repo, add it as an MCP server (Claude Code: `claude mcp add`; Codex: `~/.codex/config.toml`), and copy its `skills/earshot` folder into `.claude/skills/` and `.agents/skills/`.
 
 ## ✦ Rules it follows
 

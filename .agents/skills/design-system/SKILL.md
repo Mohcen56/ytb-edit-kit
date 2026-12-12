@@ -64,7 +64,7 @@ If an answer is vague, ask again with sharper options. If two answers fight (a "
 ```
 The values above are placeholders: write the creator's own.
 3. Check that every sound in `design.json` → `sfx` has its file in `sfx/`; name any that are missing.
-4. Add a line to `CLAUDE.md`: "Brand: read brand/design.md before any visual, thumbnail or edit."
+4. Add a line to `CLAUDE.md`, `AGENTS.md` and `GEMINI.md`: "Brand: read brand/design.md before any visual, thumbnail or edit."
 5. Show a one-page style guide (HTML artifact): swatches, fonts, a sample thumbnail, a sample caption frame and the Never list.
 
 ## Later changes
